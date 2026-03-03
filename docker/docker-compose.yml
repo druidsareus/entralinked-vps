@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  entralinked:
+    build: .
+    container_name: entralinked
+    ports:
+      - "80:80"
+      - "443:443"
+      - "29900:29900/udp"
+      - "53:53/udp"
+    volumes:
+      - ./config/entralinked/config.json:/opt/entralinked/config.json
+      - ./data/players:/opt/entralinked/players
+      - ./data/users:/opt/entralinked/users
+    environment:
+      - JAVA_OPTS=-Djava.awt.headless=true -Xmx1g
+    restart: unless-stopped
+    networks:
+      - entralinked
+
+networks:
+  entralinked:
+    driver: bridge

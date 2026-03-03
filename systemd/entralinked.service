@@ -1,0 +1,14 @@
+[Unit]
+Description=Entralinked Nintendo DS Game Sync Emulator
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/entralinked
+ExecStart=/usr/lib/jvm/temurin-21-jdk-amd64/bin/java -Djava.awt.headless=true -Djava.net.preferIPv4Stack=true -Xmx1g -jar /opt/entralinked/build/libs/entralinked.jar disablegui
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target

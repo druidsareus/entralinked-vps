@@ -1,0 +1,32 @@
+# Local configuration
+config/entralinked/config.json
+!config/examples/
+
+# Data directories
+data/
+players/
+users/
+backups/
+
+# System files
+.DS_Store
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+.tmp/
+
+# Docker
+.dockerignore
+
+# Build artifacts
+build/
+dist/
+*.jar

@@ -1,0 +1,7 @@
+{
+  "hostName": "YOUR-VPS-IP-ADDRESS",
+  "clearPlayerDreamInfoOnWake": true,
+  "allowOverwritingPlayerDreamInfo": false,
+  "allowPlayerGameVersionMismatch": false,
+  "allowWfcRegistrationThroughLogin": true
+}
